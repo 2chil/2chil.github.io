@@ -11,5 +11,7 @@ Live: https://runlocaltools.com/
 | SignLane — PDF fill, sign & redact | https://signlane.runlocaltools.com/ | [2chil/SignLane](https://github.com/2chil/SignLane) |
 | Save Image As — image converter & extension | https://saveimageas.runlocaltools.com/ | [2chil/Save-image-as](https://github.com/2chil/Save-image-as) |
 | GridToSheet — web tables to Excel/CSV | https://gridtosheet.runlocaltools.com/ | [2chil/GridToSheet](https://github.com/2chil/GridToSheet) |
+| WaveOrbit — local audio & video transcription | https://waveorbit.runlocaltools.com/ | [2chil/WaveOrbit](https://github.com/2chil/WaveOrbit) |
+| UpscaleNest — local AI image upscaler | https://upscalenest.runlocaltools.com/ | [2chil/UpscaleNest](https://github.com/2chil/UpscaleNest) |
 
 This repository is the GitHub Pages user site for `2chil`; it is served at the apex domain `runlocaltools.com` (see `CNAME`). Each project repository sets its own custom domain (`<tool>.runlocaltools.com`), which overrides the user-site domain for that project.

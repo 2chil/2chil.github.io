@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>RunLocalTools — 100% Local, Privacy-First Browser Tools (No Upload)</title>
-<meta name="description" content="Five free browser tools that run entirely on your device: AI background removal, image &amp; PDF OCR, PDF form filling, signing and redaction, image conversion, and one-click web-table capture. No upload, no sign-up." />
+<meta name="description" content="Seven free browser tools that run entirely on your device: AI background removal, image &amp; PDF OCR, PDF form filling, signing and redaction, image conversion, one-click web-table capture, audio &amp; video transcription, and AI image upscaling. No upload, no sign-up." />
 <link rel="canonical" href="https://runlocaltools.com/" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#070910" />
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="RunLocalTools" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="RunLocalTools — 100% Local, Privacy-First Browser Tools" />
-<meta property="og:description" content="Five browser tools that run entirely on your device. No upload. No sign-up. Your files never leave your computer." />
+<meta property="og:description" content="Seven browser tools that run entirely on your device. No upload. No sign-up. Your files never leave your computer." />
 <meta property="og:url" content="https://runlocaltools.com/" />
 <meta property="og:image" content="https://runlocaltools.com/assets/og-image.png" />
 <meta property="og:image:width" content="1200" />
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="RunLocalTools — 100% Local · No Upload · Privacy-first" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="RunLocalTools — 100% Local, Privacy-First Browser Tools" />
-<meta name="twitter:description" content="Five browser tools that run entirely on your device. No upload. No sign-up." />
+<meta name="twitter:description" content="Seven browser tools that run entirely on your device. No upload. No sign-up." />
 <meta name="twitter:image" content="https://runlocaltools.com/assets/og-image.png" />
 <link rel="stylesheet" href="/assets/style.css" />
 <script type="application/ld+json">
@@ -108,6 +108,32 @@
               "operatingSystem": "Any (web browser), Chrome",
               "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
             }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "WaveOrbit",
+              "url": "https://waveorbit.runlocaltools.com/",
+              "description": "Free on-device audio and video transcription with Whisper. Timestamped TXT, SRT and VTT in 99 languages — no upload, no sign-up, no minute limits.",
+              "applicationCategory": "MultimediaApplication",
+              "operatingSystem": "Any (web browser)",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "UpscaleNest",
+              "url": "https://upscalenest.runlocaltools.com/",
+              "description": "Free on-device AI image upscaler (Real-ESRGAN) with 2× and 4× output, before/after comparison and PNG, JPG or WebP export. No upload, no sign-up, no watermark.",
+              "applicationCategory": "MultimediaApplication",
+              "operatingSystem": "Any (web browser)",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
           }
         ]
       }
@@ -175,7 +201,7 @@
     <p class="pill">100% Local · No Upload · Privacy-first</p>
     <h1 id="hero-title">Tools that run in your browser — <span class="grad">never on someone else’s server.</span></h1>
     <p class="lede">
-      RunLocalTools is a small collection of everyday utilities for images, PDFs, OCR and tables.
+      RunLocalTools is a small collection of everyday utilities for images, audio, video, PDFs, OCR and tables.
       Every tool processes your files on your own device with JavaScript and WebAssembly,
       so nothing you open is ever uploaded.
     </p>
@@ -193,7 +219,7 @@
 
   <section id="tools" class="wrap section" aria-labelledby="tools-title">
     <div class="section-head">
-      <h2 id="tools-title">Five tools. One rule: your files stay with you.</h2>
+      <h2 id="tools-title">Seven tools. One rule: your files stay with you.</h2>
       <p>Pick a tool to open it on its own address. Each one runs entirely inside the browser tab.</p>
     </div>
 
@@ -292,6 +318,44 @@
         <span class="tool-url">gridtosheet.runlocaltools.com</span>
       </article>
 
+      <article class="tool-card" aria-labelledby="tool-waveorbit">
+        <div class="tool-top">
+          <span class="tool-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h2l2-6 3 12 3-16 3 12 2-4h3"/></svg>
+          </span>
+          <span class="tag">Audio</span>
+        </div>
+        <h3 id="tool-waveorbit">WaveOrbit <span class="h3-sub">Audio &amp; Video Transcription</span></h3>
+        <p class="tool-desc">Turn audio and video files into timestamped text and subtitles with the Whisper speech model running entirely in your browser — no upload, no sign-up and no minute limits.</p>
+        <ul class="tool-features">
+          <li>MP3, WAV, M4A, OGG, FLAC, WebM, MP4 and MOV</li>
+          <li>Whisper Tiny &amp; Base · 99 languages · translate to English</li>
+          <li>Timestamped TXT, SRT and VTT export</li>
+          <li>Pro $9 planned: batch + ZIP, Small model, DOCX/CSV</li>
+        </ul>
+        <a class="tool-link" href="https://waveorbit.runlocaltools.com/">Open WaveOrbit <span aria-hidden="true">→</span></a>
+        <span class="tool-url">waveorbit.runlocaltools.com</span>
+      </article>
+
+      <article class="tool-card" aria-labelledby="tool-upscalenest">
+        <div class="tool-top">
+          <span class="tool-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4"/><path d="M11 4h9v9"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+          </span>
+          <span class="tag">Image</span>
+        </div>
+        <h3 id="tool-upscalenest">UpscaleNest <span class="h3-sub">AI Image Upscaler</span></h3>
+        <p class="tool-desc">Upscale blurry photos, product shots and small logos 2× or 4× with Real-ESRGAN running on your own device — with a before/after slider and PNG, JPG or WebP export.</p>
+        <ul class="tool-features">
+          <li>On-device Real-ESRGAN AI · 2× and 4×</li>
+          <li>Before/after slider · transparent PNG alpha</li>
+          <li>PNG, JPG, WebP export with EXIF removed</li>
+          <li>Pro $9 planned: batch + ZIP, x4plus model, 8×</li>
+        </ul>
+        <a class="tool-link" href="https://upscalenest.runlocaltools.com/">Open UpscaleNest <span aria-hidden="true">→</span></a>
+        <span class="tool-url">upscalenest.runlocaltools.com</span>
+      </article>
+
     </div>
   </section>
 
@@ -353,6 +417,8 @@
       <a href="https://signlane.runlocaltools.com/">SignLane</a>
       <a href="https://saveimageas.runlocaltools.com/">Save Image As</a>
       <a href="https://gridtosheet.runlocaltools.com/">GridToSheet</a>
+      <a href="https://waveorbit.runlocaltools.com/">WaveOrbit</a>
+      <a href="https://upscalenest.runlocaltools.com/">UpscaleNest</a>
     </nav>
   </div>
   <div class="wrap footer-bottom">
