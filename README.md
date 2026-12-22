@@ -18,5 +18,6 @@ Live: https://runlocaltools.com/
 | SDSOrbit — local 16-section SDS draft writer & GHS label maker | https://sdsorbit.runlocaltools.com/ | [2chil/SDSOrbit](https://github.com/2chil/SDSOrbit) |
 | SuperbillOrbit — local superbill & Good Faith Estimate generator | https://superbillorbit.runlocaltools.com/ | [2chil/SuperbillOrbit](https://github.com/2chil/SuperbillOrbit) |
 | LeaseOrbit — state-aware landlord notices & residential lease drafts | https://leaseorbit.runlocaltools.com/ | [2chil/LeaseOrbit](https://github.com/2chil/LeaseOrbit) |
+| NutriLabelOrbit — FDA Nutrition Facts label generator & recipe nutrition calculator | https://nutrilabelorbit.runlocaltools.com/ | [2chil/NutriLabelOrbit](https://github.com/2chil/NutriLabelOrbit) |
 
 This repository is the GitHub Pages user site for `2chil`; it is served at the apex domain `runlocaltools.com` (see `CNAME`). Each project repository sets its own custom domain (`<tool>.runlocaltools.com`), which overrides the user-site domain for that project.
