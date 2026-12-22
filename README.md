@@ -14,5 +14,9 @@ Live: https://runlocaltools.com/
 | WaveOrbit — local audio & video transcription | https://waveorbit.runlocaltools.com/ | [2chil/WaveOrbit](https://github.com/2chil/WaveOrbit) |
 | UpscaleNest — local AI image upscaler | https://upscalenest.runlocaltools.com/ | [2chil/UpscaleNest](https://github.com/2chil/UpscaleNest) |
 | InvoOrbit — local invoice, quote, receipt & PO generator | https://invoorbit.runlocaltools.com/ | [2chil/InvoOrbit](https://github.com/2chil/InvoOrbit) |
+| PayAppOrbit — local construction pay application, SOV & lien waivers | https://payapporbit.runlocaltools.com/ | [2chil/PayAppOrbit](https://github.com/2chil/PayAppOrbit) |
+| SDSOrbit — local 16-section SDS draft writer & GHS label maker | https://sdsorbit.runlocaltools.com/ | [2chil/SDSOrbit](https://github.com/2chil/SDSOrbit) |
+| SuperbillOrbit — local superbill & Good Faith Estimate generator | https://superbillorbit.runlocaltools.com/ | [2chil/SuperbillOrbit](https://github.com/2chil/SuperbillOrbit) |
+| LeaseOrbit — state-aware landlord notices & residential lease drafts | https://leaseorbit.runlocaltools.com/ | [2chil/LeaseOrbit](https://github.com/2chil/LeaseOrbit) |
 
 This repository is the GitHub Pages user site for `2chil`; it is served at the apex domain `runlocaltools.com` (see `CNAME`). Each project repository sets its own custom domain (`<tool>.runlocaltools.com`), which overrides the user-site domain for that project.
