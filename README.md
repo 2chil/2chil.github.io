@@ -13,5 +13,6 @@ Live: https://runlocaltools.com/
 | GridToSheet — web tables to Excel/CSV | https://gridtosheet.runlocaltools.com/ | [2chil/GridToSheet](https://github.com/2chil/GridToSheet) |
 | WaveOrbit — local audio & video transcription | https://waveorbit.runlocaltools.com/ | [2chil/WaveOrbit](https://github.com/2chil/WaveOrbit) |
 | UpscaleNest — local AI image upscaler | https://upscalenest.runlocaltools.com/ | [2chil/UpscaleNest](https://github.com/2chil/UpscaleNest) |
+| InvoOrbit — local invoice, quote, receipt & PO generator | https://invoorbit.runlocaltools.com/ | [2chil/InvoOrbit](https://github.com/2chil/InvoOrbit) |
 
 This repository is the GitHub Pages user site for `2chil`; it is served at the apex domain `runlocaltools.com` (see `CNAME`). Each project repository sets its own custom domain (`<tool>.runlocaltools.com`), which overrides the user-site domain for that project.
