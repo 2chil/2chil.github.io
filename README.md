@@ -19,5 +19,8 @@ Live: https://runlocaltools.com/
 | SuperbillOrbit — local superbill & Good Faith Estimate generator | https://superbillorbit.runlocaltools.com/ | [2chil/SuperbillOrbit](https://github.com/2chil/SuperbillOrbit) |
 | LeaseOrbit — state-aware landlord notices & residential lease drafts | https://leaseorbit.runlocaltools.com/ | [2chil/LeaseOrbit](https://github.com/2chil/LeaseOrbit) |
 | NutriLabelOrbit — FDA Nutrition Facts label generator & recipe nutrition calculator | https://nutrilabelorbit.runlocaltools.com/ | [2chil/NutriLabelOrbit](https://github.com/2chil/NutriLabelOrbit) |
+| EsaOrbit — DRAFT Phase I ESA report builder | https://esaorbit.runlocaltools.com/ | [2chil/EsaOrbit](https://github.com/2chil/EsaOrbit) |
+| StormOrbit — DRAFT SWPPP & stormwater inspection log builder | https://stormorbit.runlocaltools.com/ | [2chil/StormOrbit](https://github.com/2chil/StormOrbit) |
+| MedChronOrbit — DRAFT medical chronology workbench | https://medchronorbit.runlocaltools.com/ | [2chil/MedChronOrbit](https://github.com/2chil/MedChronOrbit) |
 
 This repository is the GitHub Pages user site for `2chil`; it is served at the apex domain `runlocaltools.com` (see `CNAME`). Each project repository sets its own custom domain (`<tool>.runlocaltools.com`), which overrides the user-site domain for that project.
