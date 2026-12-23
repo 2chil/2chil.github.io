@@ -22,5 +22,6 @@ Live: https://runlocaltools.com/
 | EsaOrbit — DRAFT Phase I ESA report builder | https://esaorbit.runlocaltools.com/ | [2chil/EsaOrbit](https://github.com/2chil/EsaOrbit) |
 | StormOrbit — DRAFT SWPPP & stormwater inspection log builder | https://stormorbit.runlocaltools.com/ | [2chil/StormOrbit](https://github.com/2chil/StormOrbit) |
 | MedChronOrbit — DRAFT medical chronology workbench | https://medchronorbit.runlocaltools.com/ | [2chil/MedChronOrbit](https://github.com/2chil/MedChronOrbit) |
+| PentestOrbit — DRAFT penetration test report builder | https://pentestorbit.runlocaltools.com/ | [2chil/PentestOrbit](https://github.com/2chil/PentestOrbit) |
 
 This repository is the GitHub Pages user site for `2chil`; it is served at the apex domain `runlocaltools.com` (see `CNAME`). Each project repository sets its own custom domain (`<tool>.runlocaltools.com`), which overrides the user-site domain for that project.
