@@ -23,5 +23,6 @@ Live: https://runlocaltools.com/
 | StormOrbit — DRAFT SWPPP & stormwater inspection log builder | https://stormorbit.runlocaltools.com/ | [2chil/StormOrbit](https://github.com/2chil/StormOrbit) |
 | MedChronOrbit — DRAFT medical chronology workbench | https://medchronorbit.runlocaltools.com/ | [2chil/MedChronOrbit](https://github.com/2chil/MedChronOrbit) |
 | PentestOrbit — DRAFT penetration test report builder | https://pentestorbit.runlocaltools.com/ | [2chil/PentestOrbit](https://github.com/2chil/PentestOrbit) |
+| RentRiskAtlas — US county rent & FEMA disaster risk lookup database (HUD FMR + NRI) | https://rentriskatlas.runlocaltools.com/ | [2chil/RentRiskAtlas](https://github.com/2chil/RentRiskAtlas) |
 
 This repository is the GitHub Pages user site for `2chil`; it is served at the apex domain `runlocaltools.com` (see `CNAME`). Each project repository sets its own custom domain (`<tool>.runlocaltools.com`), which overrides the user-site domain for that project.
