@@ -210,6 +210,7 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
   background: linear-gradient(180deg, var(--panel-2), var(--panel));
   border: 1px solid var(--border);
   border-radius: var(--radius);
+  scroll-margin-top: 84px;
   transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
 }
 .tool-card:hover {
@@ -299,6 +300,103 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
   color: #7b8599;
   word-break: break-all;
 }
+
+/* Pro tools strip + one-time Pro price badges (no subscription) */
+.pro-strip {
+  margin: 0 0 28px;
+  padding: 20px 22px;
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  border-radius: var(--radius);
+  background:
+    radial-gradient(520px 180px at 0% 0%, rgba(124, 92, 255, 0.16), transparent 70%),
+    linear-gradient(180deg, rgba(19, 26, 44, 0.92), rgba(16, 22, 38, 0.92));
+}
+.pro-strip-head { margin-bottom: 14px; }
+.pro-strip-head h3 {
+  margin: 0 0 4px;
+  font-size: 1.08rem;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+}
+.pro-strip-head p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.pro-strip-head strong { color: var(--text); font-weight: 650; }
+.pro-strip-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.pro-strip-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 6px 5px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgba(7, 9, 16, 0.55);
+  color: var(--text);
+  font-size: 0.86rem;
+  font-weight: 650;
+  transition: border-color 0.12s ease, background 0.12s ease;
+}
+.pro-strip-list a:hover {
+  text-decoration: none;
+  border-color: rgba(34, 211, 238, 0.55);
+  background: rgba(34, 211, 238, 0.08);
+}
+.pro-strip-list .price-badge { font-size: 0.68rem; padding: 2px 8px; }
+
+.price-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 0 0 10px;
+}
+.price-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(34, 211, 238, 0.42);
+  background: rgba(34, 211, 238, 0.12);
+  color: #a5f3fc;
+  font-size: 0.74rem;
+  font-weight: 750;
+  letter-spacing: 0.01em;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.price-note { font-size: 0.76rem; font-weight: 600; color: var(--muted); }
+
+/* Small secondary links on Pro cards: competitor alternative pages */
+.tool-alts {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed rgba(32, 42, 64, 0.9);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+.tool-alts-label {
+  color: #7b8599;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+.tool-alts a {
+  color: var(--muted);
+  text-decoration: underline;
+  text-decoration-color: rgba(124, 92, 255, 0.45);
+  text-underline-offset: 2px;
+}
+.tool-alts a:hover { color: var(--text); text-decoration-color: var(--cyan); }
 
 /* Why cards */
 .why-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
@@ -429,5 +527,6 @@ details p { margin: 12px 0 2px; color: var(--muted); font-size: 0.94rem; }
   .hero { padding-top: 56px; }
   .site-nav { gap: 14px; font-size: 0.88rem; }
   .section { padding: 48px 24px; }
+  .pro-strip { padding: 16px 16px; }
   .cookie-banner__inner { padding: 0 18px; }
 }
